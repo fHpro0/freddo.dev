@@ -17,11 +17,11 @@ const altEn = siteBase + localizedPath(Astro.url.pathname, 'en')
 const altDe = siteBase + localizedPath(Astro.url.pathname, 'de')
 
 const {
-  title = 'Frederick Hörner — Full-Stack Developer',
-  description = 'Personal portfolio of Frederick Hörner, Full-Stack Developer at United Automation Hub. Building modern web applications with TypeScript, Vue.js, Python, Astro, and more.',
+  title = 'Frederick Hörner — Senior Software Engineer & Technical Product Owner',
+  description = 'Personal portfolio of Frederick Hörner, Senior Software Engineer & Technical Product Owner at United Automation Hub. Building modern web applications with TypeScript, Vue.js, Python, Astro, and more.',
   image = '/og-image.png',
   author = 'Frederick Hörner',
-  keywords = 'Frederick Hörner, freddo, fHpro0, Full-Stack Developer, TypeScript, Vue.js, Python, PHP, Astro, portfolio',
+  keywords = 'Frederick Hörner, freddo, fHpro0, Senior Software Engineer, Technical Product Owner, TypeScript, Vue.js, Python, PHP, Astro, portfolio',
 } = Astro.props
 
 const canonicalUrl = Astro.site
@@ -33,7 +33,7 @@ const personSchema = JSON.stringify({
   '@type': 'Person',
   name: 'Frederick Hörner',
   alternateName: ['Freddo', 'fHpro0', 'Freddy'],
-  jobTitle: 'Full-Stack Developer',
+  jobTitle: 'Senior Software Engineer & Technical Product Owner',
   worksFor: { '@type': 'Organization', name: 'United Automation Hub', url: 'https://www.united-automationhub.com' },
   url: 'https://freddo.dev',
   sameAs: [

@@ -14,14 +14,14 @@ export const ui = {
     'nav.featured': 'Featured',
     'nav.reads': 'Reads',
 
-    'footer.role': 'Full-Stack Developer',
+    'footer.role': 'Senior Software Engineer & Technical Product Owner',
     'footer.madeWith': 'Made with',
 
-    'home.meta.title': 'Frederick Hörner — Full-Stack Developer',
+    'home.meta.title': 'Frederick Hörner — Senior Software Engineer & Technical Product Owner',
     'home.meta.description':
-      'Personal portfolio of Frederick Hörner, a Full-Stack Developer at United Automation Hub. Specializing in TypeScript, Vue.js, Python, Astro, and AI/LLM integrations.',
+      'Personal portfolio of Frederick Hörner, Senior Software Engineer & Technical Product Owner at United Automation Hub. Specializing in TypeScript, Vue.js, Python, Astro, and AI/LLM integrations.',
     'home.hero.eyebrow': "Hey, I'm",
-    'home.hero.role': 'Full-Stack Developer',
+    'home.hero.role': 'Senior Software Engineer & Technical Product Owner',
     'home.hero.desc':
       'Building modern web applications with a passion for clean, scalable code and great developer experiences.',
     'home.stats.experience': 'Years Experience',
@@ -30,7 +30,7 @@ export const ui = {
     'home.stats.curiosity': 'Curiosity',
     'home.about.title': 'About Me',
     'home.about.p1':
-      'I developed an interest in programming at 15, starting with HTML, JavaScript, and CSS. After a detour into industrial mechanics at {scherdel}, I found my path — completing a 3-year apprenticeship (2019–2022) as a Specialist in Application Development at a digital agency, where I stayed on as a Full-Stack Developer. From January 2027 I build software at {uah}.',
+      'I developed an interest in programming at 15, starting with HTML, JavaScript, and CSS. After a detour into industrial mechanics at {scherdel}, I found my path — completing a 3-year apprenticeship (2019–2022) as a Specialist in Application Development at a digital agency, where I stayed on as a Full-Stack Developer. From January 2027 I am Senior Software Engineer & Technical Product Owner at {uah}.',
     'home.about.p2':
       "I'm passionate about building clean, modern software — from full-stack web applications to AI-assisted tooling. Always expanding my skills and exploring what's next.",
     'home.skills.title': 'Skills & Tools',
@@ -84,14 +84,14 @@ export const ui = {
     'nav.featured': 'Highlight',
     'nav.reads': 'Reads',
 
-    'footer.role': 'Full-Stack Entwickler',
+    'footer.role': 'Senior Software Engineer & Technical Product Owner',
     'footer.madeWith': 'Erstellt mit',
 
-    'home.meta.title': 'Frederick Hörner — Full-Stack Entwickler',
+    'home.meta.title': 'Frederick Hörner — Senior Software Engineer & Technical Product Owner',
     'home.meta.description':
-      'Persönliches Portfolio von Frederick Hörner, Full-Stack Entwickler bei United Automation Hub. Spezialisiert auf TypeScript, Vue.js, Python, Astro und KI/LLM-Integrationen.',
+      'Persönliches Portfolio von Frederick Hörner, Senior Software Engineer & Technical Product Owner bei United Automation Hub. Spezialisiert auf TypeScript, Vue.js, Python, Astro und KI/LLM-Integrationen.',
     'home.hero.eyebrow': 'Hey, ich bin',
-    'home.hero.role': 'Full-Stack Entwickler',
+    'home.hero.role': 'Senior Software Engineer & Technical Product Owner',
     'home.hero.desc':
       'Ich baue moderne Webanwendungen — mit Leidenschaft für sauberen, skalierbaren Code und gute Developer Experience.',
     'home.stats.experience': 'Jahre Erfahrung',
@@ -100,7 +100,7 @@ export const ui = {
     'home.stats.curiosity': 'Neugier',
     'home.about.title': 'Über mich',
     'home.about.p1':
-      'Mit 15 begann mein Interesse am Programmieren — zuerst mit HTML, JavaScript und CSS. Nach einem Abstecher in die Industriemechanik bei {scherdel} fand ich meinen Weg: eine 3-jährige Ausbildung (2019–2022) zum Fachinformatiker für Anwendungsentwicklung in einer Digitalagentur, in der ich danach als Full-Stack Entwickler geblieben bin. Ab Januar 2027 entwickle ich Software bei {uah}.',
+      'Mit 15 begann mein Interesse am Programmieren — zuerst mit HTML, JavaScript und CSS. Nach einem Abstecher in die Industriemechanik bei {scherdel} fand ich meinen Weg: eine 3-jährige Ausbildung (2019–2022) zum Fachinformatiker für Anwendungsentwicklung in einer Digitalagentur, in der ich danach als Full-Stack Entwickler geblieben bin. Ab Januar 2027 bin ich Senior Software Engineer & Technical Product Owner bei {uah}.',
     'home.about.p2':
       'Ich liebe es, saubere, moderne Software zu bauen — von Full-Stack-Webanwendungen bis zu KI-gestützten Tools. Immer dabei, meine Skills zu erweitern und zu erkunden, was als Nächstes kommt.',
     'home.skills.title': 'Skills & Tools',
